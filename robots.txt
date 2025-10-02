@@ -1,0 +1,11 @@
+# robots.txt for Dgiftz Cleaning Service
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://dgiftzcleaningservice.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /cgi-bin/
+Disallow: /private/

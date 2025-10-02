@@ -1,0 +1,9 @@
+✓ Compress images (WebP format where possible)
+✓ Minify CSS and JavaScript
+✓ Implement lazy loading for images
+✓ Enable browser caching
+✓ Use CDN for assets
+✓ Reduce server response time
+✓ Optimize CSS delivery
+✓ Remove render-blocking resources
+✓ Implement critical CSS
